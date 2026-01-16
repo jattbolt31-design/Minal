@@ -1,2 +1,2 @@
-# Minal
+
 E herbarium 
